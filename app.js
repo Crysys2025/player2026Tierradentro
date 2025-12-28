@@ -1,4 +1,4 @@
-const audio = new Audio('https://stream.zeno.fm/xv084ye33mruv');
+const audio = new Audio('https://stream.zeno.fm/pcsxei1d3h0tv');
 audio.autoplay = true;
 const playBtn = document.getElementById('playBtn');
 const volumeSlider = document.getElementById('volumeSlider');
@@ -345,7 +345,7 @@ function showUpdateNotification() {
 // Enhanced metadata fetching with offline support
 async function fetchMetadata() {
   try {
-    const response = await fetch('https://zenoplay.zenomedia.com/api/zenofm/nowplaying/xv084ye33mruv'); // COLOCAR LA URL DE API -----------------------------------------------------------------------------------------------------------------------------------
+    const response = await fetch('https://zenoplay.zenomedia.com/api/zenofm/nowplaying/pcsxei1d3h0tv'); // COLOCAR LA URL DE API -----------------------------------------------------------------------------------------------------------------------------------
     const data = await response.json();
     
     // Store in localStorage for offline access
