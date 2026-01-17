@@ -7,7 +7,7 @@ const albumArt = document.getElementById('albumArt');
 const backgroundArt = document.getElementById('backgroundArt');
 const songInfo = document.getElementById('songInfo');
 const artistInfo = document.getElementById('artistInfo');
-const defaultImage = 'https://i.imgur.com/bX2BaT0.png';
+const defaultImage = 'https://i.imgur.com/flqCmC0.png';
 let isPlaying = false;
 
 // PWA and iOS Compatibility Enhancements
